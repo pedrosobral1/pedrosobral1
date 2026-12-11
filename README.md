@@ -38,4 +38,4 @@ Portuguese (native) · English (C1) · Spanish (C1) · German (B1)
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/pedrosobral111/)
+[LinkedIn](https://www.linkedin.com/in/pedrosobral111/) · [pedrosobral111@proton.me](mailto:pedrosobral111@proton.me)
