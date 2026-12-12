@@ -1,6 +1,6 @@
 ## Hi, I'm Pedro 👋
 
-**Identity & Application Security Engineer · Microsoft Entra ID · Python / TypeScript / .NET**
+**Identity & Software/LLM&Agents/Security development · Microsoft Entra ID · Python / TypeScript / .NET**
 
 I build web apps that hold up when someone tries to break them. My work sits where three
 things meet: **identity** (Entra ID, OAuth 2.0 / OIDC, MSAL, Microsoft Graph, Conditional
@@ -30,7 +30,7 @@ React + TypeScript · FastAPI · SQLAlchemy · Alembic · Docker · GitHub Actio
 
 ### Certifications
 
-eJPT · HTB CPTS
+eJPT · HTB CPTS · HTB COAE
 
 ### Languages
 
